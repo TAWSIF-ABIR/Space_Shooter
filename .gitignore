@@ -1,0 +1,25 @@
+# Visual Studio / build
+.vs/
+Debug/
+Release/
+bin/
+obj/
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog
+*.sdf
+*.opensdf
+*.user
+*.suo
+*.exe
+*.dll
+*.lib
+*.exp
+
+# OS
+Thumbs.db
+
+# Too-large asset
+Space Shooter (beta)/music/hbg.wav
